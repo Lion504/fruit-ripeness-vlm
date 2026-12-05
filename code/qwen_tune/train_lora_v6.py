@@ -9,6 +9,8 @@ env:   RIPENESS_TRAINING_DIR, RIPENESS_BANANA_DATASET, RIPENESS_QWEN_BASE, HF_HO
        PARTIAL=1 (round 33: 15% of random crops keep only 40-75% of a side, so cut-off fruit is seen in training)
        NEG_EXTRA=<csv> (round 39, pass1 only: extra "none" photos, columns path (any other columns ignored); every row is
                         added once per epoch with label none and the normal augmentation. Unset = rounds 29-38 behaviour)
+       EDGE_CUT=<0..1> (round 41, pass1 only: share of banana/apple/tomato photos moved 25-45% past a frame edge, rest
+                        filled from the background pool; never applied to none/unclear photos)
        OUT=<dir> (default qwen-tune/lora_v6/<fruit>)   SEED=0   MAX_SAMPLES=N (stop early; capacity tests)
 Recipe: all train crops (apple/tomato: truncated and small crops kept), augmentation (flip, small rotation with
 background-pool fill, random crop, brightness/contrast/saturation jitter, mild blur, 'unclear' samples made from
@@ -61,6 +63,7 @@ LOWRES = env("LOWRES", "0") == "1"  # round 31 small-fruit and low-resolution au
 EXTRA_TRAIN = env("EXTRA_TRAIN", "")  # round 32: CSV (path,label) of extra train crops
 PARTIAL = env("PARTIAL", "0") == "1"  # round 33: 15% of random crops keep only 40-75% of a side
 NEG_EXTRA = env("NEG_EXTRA", "")  # round 39: CSV (path) of extra non-fruit photos, label none (pass1 only)
+EDGE_CUT = float(env("EDGE_CUT", "0"))  # round 41, pass1 only: share of fruit photos pushed 25-45% past the frame edge
 QT = QWEN_DIR
 DEVICE = "cuda" if torch.cuda.is_available() else "mps"
 out = Path(env("OUT", str(QT / "lora_v6" / fruit)))
@@ -255,6 +258,19 @@ def proc_bg(seed, size=256):
     return Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
 
 
+def edge_cut(img, rng):
+    """Round 41: move the photo 25-45% past one frame edge and fill the rest with a background patch,
+    so a fruit that is partly outside the frame is still seen as that fruit."""
+    w, h = img.size
+    f = rng.uniform(0.25, 0.45)
+    side = rng.choice("lrtb")
+    dx = {"l": -int(w * f), "r": int(w * f)}.get(side, 0)
+    dy = {"t": -int(h * f), "b": int(h * f)}.get(side, 0)
+    bg = Image.open(rng.choice(BG)).convert("RGB").resize((w, h))
+    bg.paste(img, (dx, dy))
+    return bg
+
+
 def make_sample(path, label, rng, aug=True):
     if path.startswith("proc:"):
         return prep_image(proc_bg(int(path[5:]))), label
@@ -269,6 +285,8 @@ def make_sample(path, label, rng, aug=True):
         if fruit != "pass1" and rng.random() < 0.04:  # unclear
             return prep_image(degrade(img, rng)), "unclear"
         img = augment(img, rng)
+        if EDGE_CUT and fruit == "pass1" and label in ("banana", "apple", "tomato") and rng.random() < EDGE_CUT:
+            img = edge_cut(img, rng)
     return prep_image(img), label
 
 
@@ -382,6 +400,7 @@ json.dump(
         "extra_train": EXTRA_TRAIN,
         "partial": PARTIAL,
         "neg_extra": NEG_EXTRA,
+        "edge_cut": EDGE_CUT,
     },
     open(out / "config.json", "w"),
 )

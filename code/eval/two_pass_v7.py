@@ -91,8 +91,9 @@ def main():
             continue
         b = b64_of(d["path"])
         try:
+            # 64, not 30: the round 41 naming add-on writes about 33-36 tokens (at most 57 seen); 30 cut answers off
             raw, d["ms_pass1"], _ = ask(ep, PASS1_PROMPT, PASS1_USER, PASS1_FORMAT, b, lora=lora(p1),
-                                        max_tokens=30, temperature=0.0)
+                                        max_tokens=64, temperature=0.0)
             d["pass1"] = json.loads(raw)["produce"]
             if d["fruit"] in ids:
                 d["stage_true"], d["ms_stage_true"] = stage(d["fruit"], b)
