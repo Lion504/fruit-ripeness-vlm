@@ -463,7 +463,7 @@ frame_small,robustness set (derived from BananaImageBD v2),framing_test/Green_Gr
 frame_small,robustness set (derived from BananaImageBD v2),framing_test/Green_Green_20_small.png,,unripe,banana,unripe
 frame_small,robustness set (derived from BananaImageBD v2),framing_test/Green_Green_41_small.png,,unripe,banana,unripe
 frame_small,robustness set (derived from BananaImageBD v2),framing_test/Green_Green_62_small.png,,unripe,banana,unripe
-frame_small,robustness set (derived from BananaImageBD v2),framing_test/Green_Green_75_small.png,,unripe,banana,unripe
+frame_small,robustness set (derived from BananaImageBD v2),framing_test/Green_Green_75_small.png,,unripe,none,
 frame_small,robustness set (derived from BananaImageBD v2),framing_test/Green_Green_78_small.png,,unripe,banana,unripe
 frame_small,robustness set (derived from BananaImageBD v2),framing_test/Green_Green_92_small.png,,unripe,banana,unripe
 frame_small,robustness set (derived from BananaImageBD v2),framing_test/Overripe_Overripe_10_small.png,,overripe,banana,overripe
@@ -561,7 +561,7 @@ frame_cut,robustness set (derived from BananaImageBD v2),framing_test/Overripe_O
 frame_cut,robustness set (derived from BananaImageBD v2),framing_test/Overripe_Overripe_188_cut.png,,overripe,none,
 frame_cut,robustness set (derived from BananaImageBD v2),framing_test/Overripe_Overripe_25_cut.png,,overripe,banana,overripe
 frame_cut,robustness set (derived from BananaImageBD v2),framing_test/Overripe_Overripe_48_cut.png,,overripe,banana,overripe
-frame_cut,robustness set (derived from BananaImageBD v2),framing_test/Overripe_Overripe_59_cut.png,,overripe,banana,overripe
+frame_cut,robustness set (derived from BananaImageBD v2),framing_test/Overripe_Overripe_59_cut.png,,overripe,none,
 frame_cut,robustness set (derived from BananaImageBD v2),framing_test/Overripe_Overripe_6_cut.png,,overripe,none,
 frame_cut,robustness set (derived from BananaImageBD v2),framing_test/Overripe_Overripe_63_cut.png,,overripe,banana,overripe
 frame_cut,robustness set (derived from BananaImageBD v2),framing_test/Overripe_Overripe_86_cut.png,,overripe,banana,overripe
@@ -784,7 +784,7 @@ apple_test,Multi-Stage Apple Dataset (Mendeley gfcmdbvw65 v4),test/IMG_1419.jpg,
 apple_test,Multi-Stage Apple Dataset (Mendeley gfcmdbvw65 v4),test/IMG_54290.jpg,"119,110,221,209",mature,apple,mature
 apple_test,Multi-Stage Apple Dataset (Mendeley gfcmdbvw65 v4),test/IMG_54690.jpg,"140,74,315,241",semi-mature,apple,semi-mature
 apple_test,Multi-Stage Apple Dataset (Mendeley gfcmdbvw65 v4),test/IMG_5614.jpg,"101,27,239,160",mature,apple,mature
-apple_test,Multi-Stage Apple Dataset (Mendeley gfcmdbvw65 v4),test/IMG_5614.jpg,"202,111,340,241",mature,apple,mature
+apple_test,Multi-Stage Apple Dataset (Mendeley gfcmdbvw65 v4),test/IMG_5614.jpg,"202,111,340,241",mature,none,
 apple_test,Multi-Stage Apple Dataset (Mendeley gfcmdbvw65 v4),test/IMG_6771.jpg,"174,66,220,120",semi-mature,apple,semi-mature
 apple_test,Multi-Stage Apple Dataset (Mendeley gfcmdbvw65 v4),test/IMG_6774.jpg,"166,102,235,170",semi-mature,apple,semi-mature
 apple_test,Multi-Stage Apple Dataset (Mendeley gfcmdbvw65 v4),test/IMG_6778.jpg,"174,116,237,173",immature,apple,immature
@@ -871,7 +871,7 @@ apple_test,Multi-Stage Apple Dataset (Mendeley gfcmdbvw65 v4),train/3200.jpg,"59
 apple_test,Multi-Stage Apple Dataset (Mendeley gfcmdbvw65 v4),train/3200.jpg,"147,103,226,179",mature,apple,mature
 apple_test,Multi-Stage Apple Dataset (Mendeley gfcmdbvw65 v4),train/3260.jpg,"32,98,92,166",semi-mature,apple,semi-mature
 apple_test,Multi-Stage Apple Dataset (Mendeley gfcmdbvw65 v4),train/3260.jpg,"95,7,146,53",semi-mature,apple,semi-mature
-apple_test,Multi-Stage Apple Dataset (Mendeley gfcmdbvw65 v4),train/3260.jpg,"96,141,141,185",semi-mature,apple,semi-mature
+apple_test,Multi-Stage Apple Dataset (Mendeley gfcmdbvw65 v4),train/3260.jpg,"96,141,141,185",semi-mature,tomato,not_yet
 apple_test,Multi-Stage Apple Dataset (Mendeley gfcmdbvw65 v4),train/3260.jpg,"184,62,299,179",mature,apple,mature
 apple_test,Multi-Stage Apple Dataset (Mendeley gfcmdbvw65 v4),train/3260.jpg,"254,227,315,275",semi-mature,apple,mature
 apple_test,Multi-Stage Apple Dataset (Mendeley gfcmdbvw65 v4),train/34.jpg,"12,93,76,159",mature,apple,mature
@@ -990,7 +990,7 @@ apple_test,Multi-Stage Apple Dataset (Mendeley gfcmdbvw65 v4),train/IMG_6791.jpg
 apple_test,Multi-Stage Apple Dataset (Mendeley gfcmdbvw65 v4),train/IMG_6792.jpg,"147,129,184,168",immature,apple,immature
 apple_test,Multi-Stage Apple Dataset (Mendeley gfcmdbvw65 v4),train/IMG_6793.jpg,"150,58,192,102",immature,apple,immature
 apple_test,Multi-Stage Apple Dataset (Mendeley gfcmdbvw65 v4),train/IMG_6794.jpg,"170,100,209,140",immature,apple,immature
-apple_test,Multi-Stage Apple Dataset (Mendeley gfcmdbvw65 v4),train/IMG_6794.jpg,"207,89,239,129",immature,apple,immature
+apple_test,Multi-Stage Apple Dataset (Mendeley gfcmdbvw65 v4),train/IMG_6794.jpg,"207,89,239,129",immature,none,
 apple_test,Multi-Stage Apple Dataset (Mendeley gfcmdbvw65 v4),train/IMG_6795.jpg,"35,117,67,149",immature,apple,immature
 apple_test,Multi-Stage Apple Dataset (Mendeley gfcmdbvw65 v4),train/IMG_6795.jpg,"65,92,132,160",immature,apple,immature
 apple_test,Multi-Stage Apple Dataset (Mendeley gfcmdbvw65 v4),train/IMG_6796.jpg,"92,29,151,89",immature,apple,immature
@@ -1918,13 +1918,13 @@ tomato_parsa_test,ParsaVictor tomato_ripeness_crops.zip,cls_tomato/test/raw/def_
 tomato_parsa_test,ParsaVictor tomato_ripeness_crops.zip,cls_tomato/test/raw/def__dataset-1420-_jpg.rf.3b9c0e3061ec8f83735d752634f7af24_2.jpg,,not_yet,tomato,not_yet
 tomato_parsa_test,ParsaVictor tomato_ripeness_crops.zip,cls_tomato/test/raw/def__dataset-1420-_jpg.rf.3b9c0e3061ec8f83735d752634f7af24_3.jpg,,not_yet,tomato,not_yet
 tomato_parsa_test,ParsaVictor tomato_ripeness_crops.zip,cls_tomato/test/raw/def__dataset-1420-_jpg.rf.3b9c0e3061ec8f83735d752634f7af24_4.jpg,,not_yet,tomato,not_yet
-tomato_parsa_test,ParsaVictor tomato_ripeness_crops.zip,cls_tomato/test/raw/def__dataset-1420-_jpg.rf.3b9c0e3061ec8f83735d752634f7af24_5.jpg,,not_yet,none,
+tomato_parsa_test,ParsaVictor tomato_ripeness_crops.zip,cls_tomato/test/raw/def__dataset-1420-_jpg.rf.3b9c0e3061ec8f83735d752634f7af24_5.jpg,,not_yet,tomato,not_yet
 tomato_parsa_test,ParsaVictor tomato_ripeness_crops.zip,cls_tomato/test/raw/def__dataset-1420-_jpg.rf.3b9c0e3061ec8f83735d752634f7af24_6.jpg,,not_yet,tomato,not_yet
 tomato_parsa_test,ParsaVictor tomato_ripeness_crops.zip,cls_tomato/test/raw/def__dataset-1420-_jpg.rf.3b9c0e3061ec8f83735d752634f7af24_7.jpg,,not_yet,tomato,not_yet
 tomato_parsa_test,ParsaVictor tomato_ripeness_crops.zip,cls_tomato/test/raw/def__dataset-1420-_jpg.rf.3b9c0e3061ec8f83735d752634f7af24_8.jpg,,not_yet,tomato,not_yet
 tomato_parsa_test,ParsaVictor tomato_ripeness_crops.zip,cls_tomato/test/raw/def__dataset-1420-_jpg.rf.3b9c0e3061ec8f83735d752634f7af24_9.jpg,,not_yet,tomato,not_yet
 tomato_parsa_test,ParsaVictor tomato_ripeness_crops.zip,cls_tomato/test/raw/def__dataset-1436-_jpg.rf.3bada45db67ee432d8380fd747750cfa_0.jpg,,not_yet,tomato,not_yet
-tomato_parsa_test,ParsaVictor tomato_ripeness_crops.zip,cls_tomato/test/raw/def__dataset-1436-_jpg.rf.3bada45db67ee432d8380fd747750cfa_1.jpg,,not_yet,tomato,not_yet
+tomato_parsa_test,ParsaVictor tomato_ripeness_crops.zip,cls_tomato/test/raw/def__dataset-1436-_jpg.rf.3bada45db67ee432d8380fd747750cfa_1.jpg,,not_yet,apple,immature
 tomato_parsa_test,ParsaVictor tomato_ripeness_crops.zip,cls_tomato/test/raw/def__dataset-1436-_jpg.rf.3bada45db67ee432d8380fd747750cfa_2.jpg,,not_yet,none,
 tomato_parsa_test,ParsaVictor tomato_ripeness_crops.zip,cls_tomato/test/raw/def__dataset-1436-_jpg.rf.3bada45db67ee432d8380fd747750cfa_3.jpg,,not_yet,tomato,not_yet
 tomato_parsa_test,ParsaVictor tomato_ripeness_crops.zip,cls_tomato/test/raw/def__dataset-1441-_jpg.rf.fedbf7770dfea4b5aea0e8ec2dcf71bc_1.jpg,,not_yet,tomato,not_yet
@@ -1990,7 +1990,7 @@ tomato_parsa_test,ParsaVictor tomato_ripeness_crops.zip,cls_tomato/test/raw/def_
 tomato_parsa_test,ParsaVictor tomato_ripeness_crops.zip,cls_tomato/test/raw/def__dataset-65-_jpg.rf.035ea3ffecf8fe5f193d0fa3ece96495_13.jpg,,not_yet,tomato,not_yet
 tomato_parsa_test,ParsaVictor tomato_ripeness_crops.zip,cls_tomato/test/raw/def__dataset-65-_jpg.rf.035ea3ffecf8fe5f193d0fa3ece96495_14.jpg,,not_yet,tomato,not_yet
 tomato_parsa_test,ParsaVictor tomato_ripeness_crops.zip,cls_tomato/test/raw/def__dataset-65-_jpg.rf.035ea3ffecf8fe5f193d0fa3ece96495_5.jpg,,not_yet,tomato,not_yet
-tomato_parsa_test,ParsaVictor tomato_ripeness_crops.zip,cls_tomato/test/raw/def__dataset-65-_jpg.rf.035ea3ffecf8fe5f193d0fa3ece96495_7.jpg,,not_yet,tomato,not_yet
+tomato_parsa_test,ParsaVictor tomato_ripeness_crops.zip,cls_tomato/test/raw/def__dataset-65-_jpg.rf.035ea3ffecf8fe5f193d0fa3ece96495_7.jpg,,not_yet,none,
 tomato_parsa_test,ParsaVictor tomato_ripeness_crops.zip,cls_tomato/test/raw/def__dataset-65-_jpg.rf.035ea3ffecf8fe5f193d0fa3ece96495_8.jpg,,not_yet,tomato,not_yet
 tomato_parsa_test,ParsaVictor tomato_ripeness_crops.zip,cls_tomato/test/raw/def__dataset-65-_jpg.rf.035ea3ffecf8fe5f193d0fa3ece96495_9.jpg,,not_yet,tomato,not_yet
 tomato_parsa_test,ParsaVictor tomato_ripeness_crops.zip,cls_tomato/test/raw/def__dataset-695-_jpg.rf.21327f37ed93028687070f2a804ef25e_1.jpg,,not_yet,none,
@@ -2120,7 +2120,7 @@ tomato_parsa_test,ParsaVictor tomato_ripeness_crops.zip,cls_tomato/test/ripe/def
 tomato_parsa_test,ParsaVictor tomato_ripeness_crops.zip,cls_tomato/test/ripe/def__dataset-340-_jpg.rf.9d9f1cfc298922b943b97d1ae991b819_0.jpg,,ready,tomato,ready
 tomato_parsa_test,ParsaVictor tomato_ripeness_crops.zip,cls_tomato/test/ripe/def__dataset-374-_jpg.rf.193d743a5b648c0b8d036bfe72ea39e4_0.jpg,,ready,tomato,ready
 tomato_parsa_test,ParsaVictor tomato_ripeness_crops.zip,cls_tomato/test/ripe/def__dataset-394-_jpg.rf.684b110b548f5f5e766bc81f2cf34e19_0.jpg,,ready,tomato,ready
-tomato_parsa_test,ParsaVictor tomato_ripeness_crops.zip,cls_tomato/test/ripe/def__dataset-394-_jpg.rf.684b110b548f5f5e766bc81f2cf34e19_1.jpg,,ready,tomato,ready
+tomato_parsa_test,ParsaVictor tomato_ripeness_crops.zip,cls_tomato/test/ripe/def__dataset-394-_jpg.rf.684b110b548f5f5e766bc81f2cf34e19_1.jpg,,ready,none,
 tomato_parsa_test,ParsaVictor tomato_ripeness_crops.zip,cls_tomato/test/ripe/def__dataset-394-_jpg.rf.684b110b548f5f5e766bc81f2cf34e19_2.jpg,,ready,tomato,ready
 tomato_parsa_test,ParsaVictor tomato_ripeness_crops.zip,cls_tomato/test/ripe/def__dataset-394-_jpg.rf.684b110b548f5f5e766bc81f2cf34e19_3.jpg,,ready,unclear,
 tomato_parsa_test,ParsaVictor tomato_ripeness_crops.zip,cls_tomato/test/ripe/def__dataset-394-_jpg.rf.684b110b548f5f5e766bc81f2cf34e19_4.jpg,,ready,tomato,ready
@@ -2255,7 +2255,7 @@ negatives,photos without a supported fruit (not published),neg_043,,none,none,
 negatives,photos without a supported fruit (not published),neg_044,,none,none,
 negatives,photos without a supported fruit (not published),neg_045,,none,none,
 negatives,photos without a supported fruit (not published),neg_046,,none,none,
-negatives,photos without a supported fruit (not published),neg_047,,none,none,
+negatives,photos without a supported fruit (not published),neg_047,,none,apple,immature
 negatives,photos without a supported fruit (not published),neg_048,,none,none,
 negatives,photos without a supported fruit (not published),neg_049,,none,none,
 negatives,photos without a supported fruit (not published),neg_050,,none,none,
@@ -2274,7 +2274,7 @@ negatives,photos without a supported fruit (not published),neg_062,,none,none,
 negatives,photos without a supported fruit (not published),neg_063,,none,none,
 negatives,photos without a supported fruit (not published),neg_064,,none,none,
 negatives,photos without a supported fruit (not published),neg_065,,none,none,
-negatives,photos without a supported fruit (not published),neg_066,,none,none,
+negatives,photos without a supported fruit (not published),neg_066,,none,apple,immature
 negatives,photos without a supported fruit (not published),neg_067,,none,none,
 negatives,photos without a supported fruit (not published),neg_068,,none,none,
 negatives,photos without a supported fruit (not published),neg_069,,none,none,

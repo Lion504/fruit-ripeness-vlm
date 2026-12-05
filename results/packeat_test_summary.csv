@@ -1,0 +1,27 @@
+level,name,expected,n,right_v1.0.0,right_v1.0.1,right_v1.1.0
+all,all photos,fruit or none,2316,234,2052,2204
+group,"real apples, tomatoes, bananas","apple, tomato or banana",303,231,40,295
+group,look-alikes,none,2013,3,2012,1909
+class,apricot,none,101,0,101,100
+class,cucumber,none,100,1,100,95
+class,lemon,none,102,0,102,88
+class,lime,none,100,0,100,95
+class,mango,none,100,0,100,99
+class,melon,none,100,0,100,100
+class,nectarine,none,102,0,102,77
+class,onion_purple,none,100,0,100,100
+class,orange,none,103,0,103,100
+class,pear,none,103,0,103,101
+class,pepper_elongated,none,100,0,100,97
+class,pepper_green,none,100,0,100,94
+class,pepper_red,none,100,0,100,99
+class,pepper_yellow,none,100,0,100,98
+class,plum,none,100,0,100,93
+class,pomegranate,none,100,0,100,93
+class,pomelo,none,100,0,100,92
+class,potato,none,100,0,100,97
+class,tangerine,none,100,0,100,90
+class,zucchini,none,102,2,101,101
+class,apple,apple,101,29,0,100
+class,banana,banana,102,102,38,102
+class,tomato,tomato,100,100,2,93
