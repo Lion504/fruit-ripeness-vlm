@@ -87,7 +87,7 @@ version is v1.1.0 (5 December 2026, new fruit-naming add-on). DOI for all
 versions, which always points to the newest one:
 [10.5281/zenodo.24417896](https://doi.org/10.5281/zenodo.24417896); DOI for v1.0.1:
 [10.5281/zenodo.24626620](https://doi.org/10.5281/zenodo.24626620); DOI for v1.0.0:
-[10.5281/zenodo.24417897](https://doi.org/10.5281/zenodo.24417897). v1.1.0 has no DOI of its own yet. Please also cite the
+[10.5281/zenodo.24417897](https://doi.org/10.5281/zenodo.24417897). DOI for v1.1.0: [10.5281/zenodo.24868043](https://doi.org/10.5281/zenodo.24868043). Please also cite the
 datasets listed at the end of `REPORT.md`.
 
 ## What is here
